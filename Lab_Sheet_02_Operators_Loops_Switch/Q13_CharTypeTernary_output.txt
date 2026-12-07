@@ -1,0 +1,2 @@
+Enter a character: 7
+7 is a Digit

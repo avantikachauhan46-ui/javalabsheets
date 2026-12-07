@@ -1,0 +1,4 @@
+Thread-1: Acquired Lock1
+Thread-1: Acquired Lock2
+Thread-2: Acquired Lock1
+Thread-2: Acquired Lock2

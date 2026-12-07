@@ -1,0 +1,6 @@
+ID: 1 | Name: Dr. Verma | Calculated Salary: 65000.0
+Dr. Verma teaches Artificial Intelligence
+Dr. Verma conducts research in Artificial Intelligence
+ID: 2 | Name: Prof. Nair | Calculated Salary: 30000.0
+ID: 3 | Name: Mr. Kapoor | Calculated Salary: 45000.0
+Mr. Kapoor manages Examinations department.

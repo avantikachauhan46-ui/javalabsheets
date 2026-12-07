@@ -1,0 +1,2 @@
+Enter Cost Price and Selling Price: 500 620
+Profit of Rs. 120.0

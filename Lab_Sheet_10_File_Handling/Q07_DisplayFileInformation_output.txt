@@ -1,0 +1,9 @@
+Enter file name: student.txt
+Exists: true
+File Name: student.txt
+Absolute Path: C:\JavaLab\student.txt
+File Size (bytes): 92
+Is File: true
+Is Directory: false
+Readable: true
+Writable: true

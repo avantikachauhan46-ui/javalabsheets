@@ -1,0 +1,2 @@
+Enter marks (0-100): -5
+InvalidMarksException: Marks -5 out of range (0-100).

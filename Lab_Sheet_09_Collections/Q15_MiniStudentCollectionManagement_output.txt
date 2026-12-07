@@ -1,0 +1,14 @@
+Total Students: 4
+Unique IDs (HashSet): [101, 102, 103, 104]
+Sorted IDs (TreeSet): [101, 102, 103, 104]
+Search ID 101 exists: true
+Forward Traversal (ArrayList via ListIterator):
+  104 - Riya
+  101 - Avantika
+  103 - Tanisha
+  102 - Saanvi
+Backward Traversal:
+  102 - Saanvi
+  103 - Tanisha
+  101 - Avantika
+  104 - Riya

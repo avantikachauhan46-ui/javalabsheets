@@ -1,0 +1,5 @@
+Enter Medicine Name: Amoxicillin
+Enter Available Quantity: 20
+Enter Required Quantity: 25
+Inventory Error: Insufficient stock for Amoxicillin. Available: 20
+Inventory transaction is completed.

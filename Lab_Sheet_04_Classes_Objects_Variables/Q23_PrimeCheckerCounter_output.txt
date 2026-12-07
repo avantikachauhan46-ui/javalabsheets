@@ -1,0 +1,3 @@
+17 is Prime: true
+20 is Prime: false
+Total Prime Checks: 2

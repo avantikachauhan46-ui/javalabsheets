@@ -1,0 +1,8 @@
+Enter 8 elements for 2x2x2 3D array:
+1 2 3 4 5 6 7 8
+Layer 0:
+1 2 
+3 4 
+Layer 1:
+5 6 
+7 8 

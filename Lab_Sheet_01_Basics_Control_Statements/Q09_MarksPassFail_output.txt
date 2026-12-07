@@ -1,0 +1,4 @@
+Enter marks of 3 subjects (out of 100): 78 65 82
+Total Marks: 225.0
+Percentage: 75.00%
+Result: PASS

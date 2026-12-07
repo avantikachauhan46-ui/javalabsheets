@@ -1,0 +1,2 @@
+Student Names: [Avantika, Saanvi, Tanisha, Riya, Vanshika, Aniket, Aarav, Priya, Neha, Rohan]
+Total Size: 10

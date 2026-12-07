@@ -1,0 +1,3 @@
+[AWT Window Opens: AWT Simple Calculator]
+Input: Number 1 = 24, Number 2 = 6 -> Click '+' -> Result: 30.0
+Input: Number 1 = 24, Number 2 = 0 -> Click '/' -> Result: Error: Divide by Zero

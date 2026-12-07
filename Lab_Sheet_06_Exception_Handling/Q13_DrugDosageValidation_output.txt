@@ -1,0 +1,5 @@
+Enter Patient Name: Meera
+Enter Drug Name: Paracetamol
+Enter Dosage (mg): 1500
+Dosage Error: Dosage 1500.0mg is unsafe! Allowed range: 1-1000 mg.
+Dosage validation is completed.

@@ -1,0 +1,3 @@
+Type: 2x2 Square Matrix
+Sum: [6,8; 10,12]
+Diff: [4,4; 4,4]

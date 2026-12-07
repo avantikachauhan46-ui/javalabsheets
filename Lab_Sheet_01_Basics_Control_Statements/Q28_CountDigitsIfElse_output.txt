@@ -1,0 +1,2 @@
+Enter a positive integer (up to 5 digits): 4589
+4 digits

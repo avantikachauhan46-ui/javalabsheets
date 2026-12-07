@@ -1,0 +1,5 @@
+Unique Sorted IDs: [101, 103, 105, 110]
+First ID: 101
+Last ID: 110
+Higher than 103: 105
+Lower than 105: 103

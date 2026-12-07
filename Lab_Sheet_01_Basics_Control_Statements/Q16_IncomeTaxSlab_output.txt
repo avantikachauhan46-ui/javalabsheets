@@ -1,0 +1,2 @@
+Enter annual income: 650000
+Calculated Income Tax: Rs. 42500.0

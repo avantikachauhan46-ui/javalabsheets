@@ -1,0 +1,17 @@
+Enter Roll, Name, Course, Marks for Student 1:
+11 Avantika BCA 94
+Enter Roll, Name, Course, Marks for Student 2:
+12 Saanvi BCA 89
+Enter Roll, Name, Course, Marks for Student 3:
+22 Tanisha BCA 91
+Enter Roll, Name, Course, Marks for Student 4:
+26 Vanshika BCA 88
+Enter Roll, Name, Course, Marks for Student 5:
+76 Riya BCA 90
+
+--- Saved Student Records ---
+11,Avantika,BCA,94.0
+12,Saanvi,BCA,89.0
+22,Tanisha,BCA,91.0
+26,Vanshika,BCA,88.0
+76,Riya,BCA,90.0

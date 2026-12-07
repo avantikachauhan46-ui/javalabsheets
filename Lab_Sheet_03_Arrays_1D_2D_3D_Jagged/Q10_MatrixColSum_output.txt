@@ -1,0 +1,3 @@
+Sum of Column 1: 12
+Sum of Column 2: 15
+Sum of Column 3: 18

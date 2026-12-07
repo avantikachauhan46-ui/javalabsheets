@@ -1,0 +1,3 @@
+Enter a number and power k: 16 2
+16 * 2^2 = 64
+16 / 2^2 = 4

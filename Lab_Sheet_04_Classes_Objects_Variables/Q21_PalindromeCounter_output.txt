@@ -1,0 +1,3 @@
+121 is Palindrome: true
+123 is Palindrome: false
+Total Checks: 2

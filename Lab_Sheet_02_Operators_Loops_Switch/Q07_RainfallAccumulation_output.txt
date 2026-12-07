@@ -1,0 +1,8 @@
+Enter rainfall (mm) for Day 1: 12.5
+Enter rainfall (mm) for Day 2: 0
+Enter rainfall (mm) for Day 3: 8.2
+Enter rainfall (mm) for Day 4: 15.0
+Enter rainfall (mm) for Day 5: 3.3
+Enter rainfall (mm) for Day 6: 0
+Enter rainfall (mm) for Day 7: 6.0
+Total 7-day rainfall: 45.0 mm

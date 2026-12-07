@@ -1,0 +1,3 @@
+Enter first string: Apple
+Enter second string: Apricot
+Apple comes before Apricot

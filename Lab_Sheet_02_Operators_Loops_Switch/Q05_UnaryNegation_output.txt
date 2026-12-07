@@ -1,0 +1,2 @@
+Enter an integer: 42
+Negated value: -42

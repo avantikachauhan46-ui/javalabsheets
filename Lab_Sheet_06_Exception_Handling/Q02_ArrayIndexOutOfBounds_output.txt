@@ -1,0 +1,2 @@
+Enter index (0-4): 7
+Error: Invalid array index! Valid range is 0 to 4.

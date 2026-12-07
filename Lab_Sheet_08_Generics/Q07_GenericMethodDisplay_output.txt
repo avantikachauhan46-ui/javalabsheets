@@ -1,0 +1,4 @@
+Value: 42 (Integer)
+Value: 3.14 (Double)
+Value: COER University (String)
+Value: A (Character)

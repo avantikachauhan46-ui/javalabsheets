@@ -1,0 +1,3 @@
+Deposited: 1500.0 | New Balance: 6500.0
+Invalid withdrawal or insufficient funds.
+Withdrawn: 2000.0 | Remaining Balance: 4500.0

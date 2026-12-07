@@ -1,0 +1,20 @@
+// Question 23: Create a Java program to determine if a number is a palindrome using a while loop.
+
+import java.util.Scanner;
+
+public class Q23_PalindromeWhile {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter an integer: ");
+        int num = sc.nextInt();
+        int original = num, rev = 0;
+
+        while (num != 0) {
+            rev = rev * 10 + (num % 10);
+            num /= 10;
+        }
+        if (original == rev) System.out.println(original + " is a Palindrome.");
+        else System.out.println(original + " is NOT a Palindrome.");
+        sc.close();
+    }
+}

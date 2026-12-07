@@ -1,0 +1,2 @@
+Main Diagonal Sum: 15
+Secondary Diagonal Sum: 15

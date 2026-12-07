@@ -1,0 +1,2 @@
+ArrayList (preserves insertion order & duplicates): [50, 10, 30, 10, 50, 20]
+HashSet (removes duplicates, unordered/hash-based): [50, 20, 10, 30]

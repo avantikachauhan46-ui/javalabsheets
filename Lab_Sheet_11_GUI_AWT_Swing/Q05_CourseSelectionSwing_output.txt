@@ -1,0 +1,6 @@
+[Swing Window Opens: Course Selection Form]
+JOptionPane Popup:
+Name: Avantika Chauhan
+Course: BCA
+Gender: Female
+Subjects: Java AI&ML

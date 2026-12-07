@@ -1,0 +1,4 @@
+Enter two numbers: 20 5
+Division: 4
+Enter array index: 9
+Caught ArrayIndexOutOfBoundsException: Index out of bounds.

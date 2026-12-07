@@ -1,0 +1,4 @@
+[Swing Window Opens: Mini Banking Application]
+Account: SB100201 | Customer: Avantika Chauhan | Balance: 10000.0
+Entered Amount: 2500 -> Click Deposit
+JOptionPane Popup: "Deposited Rs. 2500.0 | New Balance: Rs. 12500.0" 

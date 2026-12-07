@@ -1,0 +1,4 @@
+Animal eats food.
+Dog barks.
+Animal eats food.
+Cat meows.

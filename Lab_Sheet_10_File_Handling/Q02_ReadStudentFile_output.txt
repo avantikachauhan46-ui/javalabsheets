@@ -1,0 +1,5 @@
+--- Contents of student.txt ---
+Student Name: Avantika Chauhan
+Roll Number: CU-25870011
+Course: BCA (AI & ML)
+Semester: III

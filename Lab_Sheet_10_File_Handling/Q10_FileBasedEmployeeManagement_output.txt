@@ -1,0 +1,2 @@
+Enter Employee ID to search: 101
+Record Found -> ID: 101, Name: Avantika, Dept: AI_Research, Salary: 85000

@@ -1,0 +1,3 @@
+Enter two integers (0 for false, non-zero for true): 1 0
+Enter logical operator (& for AND, | for OR, ^ for XOR): |
+Result (OR): true

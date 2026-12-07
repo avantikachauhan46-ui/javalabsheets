@@ -1,0 +1,1 @@
+Book: Effective Java by Joshua Bloch | Price: Rs.750.0 | Publisher: Oxford Press

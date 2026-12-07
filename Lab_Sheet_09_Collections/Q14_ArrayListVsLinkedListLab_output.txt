@@ -1,0 +1,4 @@
+ArrayList get(1): X | Size: 3
+LinkedList get(1): X | Size: 3
+ArrayList elements: X B 
+LinkedList elements: X B 

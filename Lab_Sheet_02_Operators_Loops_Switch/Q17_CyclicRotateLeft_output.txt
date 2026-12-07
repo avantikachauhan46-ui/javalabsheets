@@ -1,0 +1,3 @@
+Enter an integer: 5
+Original: 5 (101)
+Rotated Left by 2: 20 (10100)

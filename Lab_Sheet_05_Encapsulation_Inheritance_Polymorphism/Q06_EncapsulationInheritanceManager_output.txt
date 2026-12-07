@@ -1,0 +1,1 @@
+Manager: Vikram | Salary: 95000.0 | Dept: Engineering

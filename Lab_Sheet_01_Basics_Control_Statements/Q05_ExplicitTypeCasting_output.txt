@@ -1,0 +1,3 @@
+Enter a floating-point number: 45.89
+Original double value: 45.89
+Converted int value: 45

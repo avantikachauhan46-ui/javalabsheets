@@ -1,0 +1,2 @@
+Enter Theory %, Practical %, Overall %: 42 55 48.5
+Student PASSED the course.

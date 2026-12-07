@@ -1,0 +1,3 @@
+Enter two numbers: 10 0
+Exception: Division by zero.
+Program execution completed.

@@ -1,0 +1,2 @@
+Lab Queue: [Avantika, Riya, Saanvi, Tanisha]
+After removeFirst & removeLast: [Riya, Saanvi]

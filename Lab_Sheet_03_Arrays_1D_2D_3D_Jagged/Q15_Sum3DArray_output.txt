@@ -1,0 +1,1 @@
+Sum of 3D array: 36

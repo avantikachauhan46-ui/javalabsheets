@@ -1,0 +1,6 @@
+Initial visitors: 10
+Visitor enters (postfix visitors++): 10
+After postfix: 11
+Visitor enters (prefix ++visitors): 12
+Visitor leaves (postfix visitors--): 12
+Current visitors: 11

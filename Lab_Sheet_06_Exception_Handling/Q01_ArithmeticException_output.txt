@@ -1,0 +1,2 @@
+Enter numerator and denominator: 10 0
+Error: Cannot divide by zero!

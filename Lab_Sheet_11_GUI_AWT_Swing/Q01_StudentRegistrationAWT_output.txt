@@ -1,0 +1,6 @@
+[AWT Window Opens: Student Registration Form - AWT]
+Entered: Name=Avantika Chauhan, Roll=CU-25870011, Course=BCA, Gender=Female, Semester=Semester 3
+Output TextArea displays:
+Name: Avantika Chauhan
+Roll: CU-25870011
+Course: BCA | Female | Semester 3

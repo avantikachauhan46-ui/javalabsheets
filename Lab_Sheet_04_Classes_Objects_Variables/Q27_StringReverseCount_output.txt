@@ -1,0 +1,2 @@
+Reversed: baLavaJ
+Total Reversals: 1

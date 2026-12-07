@@ -1,0 +1,2 @@
+Enter a positive integer: 24
+Factors of 24: 1 2 3 4 6 8 12 24 

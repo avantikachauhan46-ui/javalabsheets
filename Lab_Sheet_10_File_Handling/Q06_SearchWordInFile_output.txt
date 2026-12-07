@@ -1,0 +1,2 @@
+Enter word to search: Java
+Word 'Java' found 3 times.

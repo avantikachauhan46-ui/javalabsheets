@@ -1,0 +1,3 @@
+Patients: [Aarav, Meera, Kabir] | IDs: [P001, P002, P003]
+Contains ID P002? true
+After removal -> Patients: [Aarav, Kabir] | IDs: [P001, P003]

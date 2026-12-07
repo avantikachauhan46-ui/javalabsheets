@@ -1,0 +1,2 @@
+Enter an alphabet: E
+e is a Vowel.

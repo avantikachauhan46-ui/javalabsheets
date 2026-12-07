@@ -1,0 +1,2 @@
+Maximum: 89
+Minimum: 5

@@ -1,0 +1,2 @@
+Enter an integer: 1221
+1221 is a Palindrome.

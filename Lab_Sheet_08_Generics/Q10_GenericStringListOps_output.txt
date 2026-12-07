@@ -1,0 +1,5 @@
+Initial List: [Avantika, Saanvi, Riya, Tanisha, Vanshika]
+Element at index 1 (get): Saanvi
+After set(2, 'Aayushi'): [Avantika, Saanvi, Aayushi, Tanisha, Vanshika]
+After remove(3): [Avantika, Saanvi, Aayushi, Vanshika]
+Current Size: 4

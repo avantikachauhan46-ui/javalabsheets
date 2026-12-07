@@ -1,0 +1,7 @@
+Enter two numbers: 15 25
+15 == 25 : false
+15 != 25 : true
+15 > 25  : false
+15 < 25  : true
+15 >= 25 : false
+15 <= 25 : true

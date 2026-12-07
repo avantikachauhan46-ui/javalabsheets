@@ -1,0 +1,5 @@
+Thread with priority 10 executed.
+Thread with priority 8 executed.
+Thread with priority 5 executed.
+Thread with priority 3 executed.
+Thread with priority 1 executed.

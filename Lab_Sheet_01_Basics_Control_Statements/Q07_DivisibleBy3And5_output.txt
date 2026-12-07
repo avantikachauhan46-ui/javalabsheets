@@ -1,0 +1,2 @@
+Enter a number: 30
+30 is divisible by both 3 and 5.

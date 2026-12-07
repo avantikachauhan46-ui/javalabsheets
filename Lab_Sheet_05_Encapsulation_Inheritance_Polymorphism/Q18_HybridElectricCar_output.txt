@@ -1,0 +1,3 @@
+Vehicle starting.
+Car driving.
+ElectricCar charging battery.

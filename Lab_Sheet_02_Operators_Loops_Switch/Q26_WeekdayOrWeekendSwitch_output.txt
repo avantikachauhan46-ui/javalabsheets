@@ -1,0 +1,2 @@
+Enter day number (1-7): 6
+Weekend

@@ -1,0 +1,2 @@
+Enter a 3-digit integer: 121
+121 is a Palindrome.

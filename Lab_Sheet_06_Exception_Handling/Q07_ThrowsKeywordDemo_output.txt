@@ -1,0 +1,1 @@
+Handled Exception: Age 16 is under 18. Not eligible.

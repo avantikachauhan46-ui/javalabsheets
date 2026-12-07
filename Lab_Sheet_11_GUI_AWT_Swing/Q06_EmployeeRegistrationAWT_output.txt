@@ -1,0 +1,5 @@
+[AWT Window Opens: Employee Registration - AWT]
+TextArea Output:
+ID: 101 | Name: Aniket
+Dept: IT | Desig: Software Engineer
+Salary: 85000 | Gender: Male

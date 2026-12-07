@@ -1,0 +1,8 @@
+=== All Students (5) ===
+Student[ID=11, Name=Avantika Chauhan, Marks=95.0]
+Student[ID=12, Name=Saanvi Chauhan, Marks=88.5]
+Student[ID=22, Name=Tanisha Bhardwaj, Marks=91.0]
+Student[ID=26, Name=Vanshika Gulati, Marks=87.5]
+Student[ID=76, Name=Riya Sharma, Marks=90.0]
+
+Contains Avantika Chauhan? true

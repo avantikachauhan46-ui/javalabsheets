@@ -1,0 +1,12 @@
+Forward Traversal:
+Index 0: Java
+Index 1: DBMS
+Index 2: OS
+Index 3: CN
+Index 4: AI
+Backward Traversal:
+Index 4: AI
+Index 3: CN
+Index 2: OS
+Index 1: DBMS
+Index 0: Java

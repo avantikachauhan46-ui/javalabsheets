@@ -1,0 +1,2 @@
+Enter a 5-digit number: 54325
+First and last digits are the SAME (5).

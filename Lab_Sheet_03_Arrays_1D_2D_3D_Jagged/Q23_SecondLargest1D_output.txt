@@ -1,0 +1,1 @@
+Second largest element: 34

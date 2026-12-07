@@ -1,0 +1,2 @@
+Enter height in cm: 164
+Category: Average

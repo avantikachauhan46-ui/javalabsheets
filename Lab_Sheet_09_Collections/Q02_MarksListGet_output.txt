@@ -1,0 +1,4 @@
+Marks List: [78, 85, 92, 88, 95]
+First Element: 78
+Middle Element: 92
+Last Element: 95

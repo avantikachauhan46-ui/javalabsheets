@@ -1,0 +1,2 @@
+Enter course name to search: BCA
+BCA is available.

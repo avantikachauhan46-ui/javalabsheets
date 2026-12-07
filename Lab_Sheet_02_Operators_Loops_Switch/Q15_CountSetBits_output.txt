@@ -1,0 +1,2 @@
+Enter an integer: 13
+Binary: 1101 -> Set bits: 3

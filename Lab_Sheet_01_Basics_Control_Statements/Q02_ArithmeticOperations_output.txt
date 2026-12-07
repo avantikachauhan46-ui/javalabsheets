@@ -1,0 +1,6 @@
+Enter two integers: 20 6
+Addition: 26
+Subtraction: 14
+Multiplication: 120
+Division: 3
+Modulus: 2

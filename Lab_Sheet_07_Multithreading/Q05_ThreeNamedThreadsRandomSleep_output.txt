@@ -1,0 +1,3 @@
+Logger finished task after 112 ms.
+Reader finished task after 284 ms.
+Writer finished task after 419 ms.

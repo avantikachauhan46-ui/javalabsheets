@@ -1,0 +1,4 @@
+Enter Student Name: Saanvi Chauhan
+Enter Roll Number: CU-25870012
+Enter Marks: 91.5
+Record appended to students.txt successfully.

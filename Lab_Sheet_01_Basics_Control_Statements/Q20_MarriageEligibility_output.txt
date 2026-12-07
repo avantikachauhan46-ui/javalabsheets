@@ -1,0 +1,3 @@
+Enter gender (M/F): F
+Enter age: 20
+Eligible for marriage.

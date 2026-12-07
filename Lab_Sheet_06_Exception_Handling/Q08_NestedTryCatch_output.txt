@@ -1,0 +1,2 @@
+Division result: 10
+Inner catch: Array index out of range.

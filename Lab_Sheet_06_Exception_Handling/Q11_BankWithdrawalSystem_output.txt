@@ -1,0 +1,4 @@
+Enter account balance: 5000
+Enter withdrawal amount: 6500
+Transaction Error: Insufficient balance! Available: 5000.0
+Bank transaction completed.

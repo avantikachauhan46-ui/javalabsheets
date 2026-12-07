@@ -1,0 +1,4 @@
+Vehicle started.
+Car is driving.
+Battery charging...
+Vehicle stopped.

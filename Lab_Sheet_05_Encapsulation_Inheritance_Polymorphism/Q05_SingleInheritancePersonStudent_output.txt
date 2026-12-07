@@ -1,0 +1,2 @@
+Name: Avantika, Age: 20
+Roll No: 11, Course: BCA AI & ML

@@ -1,0 +1,2 @@
+Enter two numbers: 42 67
+67 is greater.

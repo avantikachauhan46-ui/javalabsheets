@@ -1,0 +1,3 @@
+Product ID: 1 | Price: Rs.499.99
+Product ID: SKU-202 | Price: Rs.1200
+Product ID: 3 | Price: Rs.850.5

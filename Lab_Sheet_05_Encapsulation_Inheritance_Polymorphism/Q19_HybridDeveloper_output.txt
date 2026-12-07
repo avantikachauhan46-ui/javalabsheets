@@ -1,0 +1,3 @@
+Employee: Avantika Chauhan (ID: 1001)
+Writing full-stack Java code.
+Researching AI model optimization.

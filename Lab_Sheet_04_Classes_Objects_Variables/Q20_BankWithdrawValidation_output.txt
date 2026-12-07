@@ -1,0 +1,2 @@
+[ICIC0001] Withdrawn: 1200.0 | Remaining: 1800.0
+[ICIC0001] Insufficient balance or invalid amount.

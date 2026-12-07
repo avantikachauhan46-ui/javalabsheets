@@ -1,0 +1,6 @@
+Original: [20, 10, 40, 20, 30, 20]
+Sorted: [10, 20, 20, 20, 30, 40]
+Reversed: [40, 30, 20, 20, 20, 10]
+Max: 40
+Min: 10
+Frequency of 20: 3
